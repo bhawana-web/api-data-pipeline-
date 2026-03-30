@@ -1,0 +1,2 @@
+crypto,price_usd
+bitcoin,65000
